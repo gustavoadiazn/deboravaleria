@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoAcción | Cuidemos Nuestro Planeta</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+  body{background:#F0FFF4;color:#333}
+  header{background:linear-gradient(135deg,#00A884,#2ECC71,#A3E635);color:white;text-align:center;padding:55px 20px;border-radius:0 0 40px 40px}
+  header h1{font-size:44px;line-height:1.1}
+  header p{margin-top:12px;font-size:18px}
+  .btn{display:inline-block;background:white;color:#00A884;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:20px}
+  .container{max-width:1000px;margin:auto;padding:30px 20px}
+  h2{font-size:28px;margin:35px 0 15px;color:#00A884}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:white;padding:20px;border-radius:20px;box-shadow:0 5px 20px rgba(0,0,0,.08);border-top:6px solid #2ECC71}
+  .card:nth-child(2){border-color:#FFB300}
+  .card:nth-child(3){border-color:#00BCD4}
+  .card:nth-child(4){border-color:#FF6B9D}
+  .alerta{background:#FFF3CD;padding:22px;border-radius:20px;border-left:8px solid #FFB300}
+  .verde{background:#D1FADF;padding:22px;border-radius:20px;margin-top:15px}
+  .metodos{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}
+  @media(max-width:600px){.metodos{grid-template-columns:1fr} header h1{font-size:32px}}
+  .metodo{background:white;padding:18px;border-radius:18px;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+  .metodo span{font-size:30px}
+  .reto{background:#00A884;color:white;padding:28px;border-radius:25px;text-align:center;margin-top:35px}
+  .reto button{background:#FFD93D;border:none;padding:12px 22px;border-radius:30px;font-weight:bold;cursor:pointer;margin-top:12px}
+  .tresR{display:flex;gap:15px;text-align:center;margin-top:15px;flex-wrap:wrap}
+  .r{flex:1;min-width:150px;background:white;padding:20px;border-radius:20px;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+  .r b{font-size:32px;display:block}
+  footer{text-align:center;padding:30px;color:#999;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div style="font-size:60px">🌍♻️🌱</div>
+  <h1>EcoAcción<br>¡Pequeñas acciones, gran cambio!</h1>
+  <p>El planeta nos necesita. Aprende qué es la EcoAcción, por qué es importante y cómo puedes ayudar desde tu casa, tu escuela y tu comunidad.</p>
+  <a class="btn" href="#acciones">Ver cómo ayudar ↓</a>
+</header>
+
+<div class="container">
+
+  <h2>🌱 ¿Qué es EcoAcción?</h2>
+  <p><b>EcoAcción</b> es un proyecto y movimiento que busca crear conciencia y tomar acciones reales para cuidar el medio ambiente. No es solo hablar del problema, ¡es actuar!</p>
+  <p style="margin-top:10px">Su objetivo es que cada persona entienda que con pequeños cambios diarios podemos reducir la contaminación, cuidar el agua, reciclar y proteger la naturaleza.</p>
+
+  <h2>😱 ¿Por qué es urgente actuar?</h2>
+  <div class="cards">
+    <div class="card"><h3>🗑️ Mucha basura</h3><p>Cada persona genera casi <b>1 kg de basura al día</b>. Gran parte termina en ríos y mares.</p></div>
+    <div class="card"><h3>🌡️ Cambio climático</h3><p>El planeta se calienta por la contaminación, los carros y la tala de árboles.</p></div>
+    <div class="card"><h3>💧 Agua contaminada</h3><p>Miles de litros de agua se desperdician y contaminan todos los días.</p></div>
+    <div class="card"><h3>🐢 Animales en peligro</h3><p>Tortugas, aves y peces mueren por plásticos que tiramos en la calle.</p></div>
+  </div>
+
+  <h2>♻️ Las 3 R: La regla de oro</h2>
+  <div class="tresR">
+    <div class="r"><b style="color:#2ECC71">REDUCE</b><p>Usa menos plástico, menos agua y menos luz. Si no lo necesitas, no lo compres.</p></div>
+    <div class="r"><b style="color:#FFB300">REUTILIZA</b><p>Dale una segunda vida a las cosas: botellas, ropa, cuadernos, bolsas.</p></div>
+    <div class="r"><b style="color:#00BCD4">RECICLA</b><p>Separa basura: orgánica, plástico, papel y vidrio. Así se puede volver a usar.</p></div>
+  </div>
+
+  <h2>⚠️ Contaminación en nuestra comunidad</h2>
+  <div class="alerta">
+    <b>Problemas que vemos todos los días:</b><br><br>
+    - Basura tirada en calles, parques y escuelas<br>
+    - Quema de basura que contamina el aire<br>
+    - Desperdicio de agua al lavarnos las manos o regar<br>
+    - Uso excesivo de bolsas y botellas de plástico<br>
+    - Poca separación de residuos en casa
+  </div>
+
+  <h2 id="acciones">✅ 8 EcoAcciones que puedes hacer HOY</h2>
+  <div class="metodos">
+    <div class="metodo"><span>💧</span><br><b>1. Cuida el agua</b><p>Cierra la llave al cepillarte y reporta fugas. ¡Cada gota cuenta!</p></div>
+    <div class="metodo"><span>🛍️</span><br><b>2. Lleva tu bolsa</b><p>Usa bolsa de tela en vez de bolsa de plástico.</p></div>
+    <div class="metodo"><span>♻️</span><br><b>3. Separa tu basura</b><p>Ten 2 botes en casa: orgánico e inorgánico.</p></div>
+    <div class="metodo"><span>🌳</span><br><b>4. Planta un árbol</b><p>Un árbol da oxígeno, sombra y hogar a muchos animales.</p></div>
+    <div class="metodo"><span>🚶‍♀️</span><br><b>5. Camina o usa bici</b><p>Si está cerca, no uses carro. Contaminas menos y haces ejercicio.</p></div>
+    <div class="metodo"><span>💡</span><br><b>6. Ahorra luz</b><p>Apaga focos y aparatos que no uses. Aprovecha la luz del día.</p></div>
+    <div class="metodo"><span>🧹</span><br><b>7. Limpia tu entorno</b><p>Organiza una limpieza en tu escuela, parque o calle con tus amigos.</p></div>
+    <div class="metodo"><span>📢</span><br><b>8. Comparte el mensaje</b><p>Enseña a tu familia y amigos a cuidar el planeta. ¡Sé un ejemplo!</p></div>
+  </div>
+
+  <div class="verde">
+    <b>💡 Dato Eco:</b> Si reciclas una botella de plástico, ahorras suficiente energía para mantener un foco prendido por 3 horas. ¡Imagínate si reciclamos todos!
+  </div>
+
+  <div class="reto">
+    <h2 style="color:white;margin:0">🌍 Reto Eco de 7 días</h2>
+    <p style="margin-top:10px">Día 1: No uses popote &nbsp;•&nbsp; Día 2: Lleva tu termo &nbsp;•&nbsp; Día 3: Recoge 5 basuras de la calle<br>Día 4: Apaga luces &nbsp;•&nbsp; Día 5: Separa tu basura &nbsp;•&nbsp; Día 6: Planta algo &nbsp;•&nbsp; Día 7: Enseña a alguien</p>
+    <button onclick="alert('¡Felicidades! Ya eres parte de EcoAcción 🌍💚 ¡El planeta te lo agradece!')">¡Me uno al reto! 🌱</button>
+  </div>
+
+  <h2>💚 Conclusión</h2>
+  <p>Cuidar el planeta no es trabajo de unos pocos, es tarea de todos. <b>No necesitamos a 100 personas perfectas, necesitamos a millones haciendo pequeños cambios.</b> Empieza hoy, empieza en tu casa, empieza contigo.</p>
+
+</div>
+
+<footer>
+  EcoAcción 💚 Cuidemos nuestro planeta juntos 🌍<br>
+  Proyecto escolar - 2026
+</footer>
+
+</body>
+</html>

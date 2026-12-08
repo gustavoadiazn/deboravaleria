@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Escolar | Mi Escuela</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+  body{background:#F4F7FF;color:#333}
+  header{background:linear-gradient(135deg,#4A6CF7,#7C5CFF,#FF6B9D);color:white;padding:20px}
+  .top{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:auto;flex-wrap:wrap;gap:10px}
+  .logo{font-size:24px;font-weight:bold}
+  nav a{color:white;text-decoration:none;margin:0 10px;font-weight:600}
+  .hero{max-width:1100px;margin:30px auto;padding:30px 20px;display:flex;gap:25px;align-items:center;flex-wrap:wrap}
+  .hero-text{flex:1;min-width:280px}
+  .hero-text h1{font-size:42px;line-height:1.1;color:#1A237E}
+  .hero-text p{margin:15px 0;font-size:17px;color:#555}
+  .hero-img{flex:1;min-width:280px;background:white;border-radius:25px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.1);text-align:center;font-size:80px}
+  .btn{background:#4A6CF7;color:white;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
+  .btn2{background:#FF6B9D;color:white;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-left:10px}
+  .container{max-width:1100px;margin:auto;padding:10px 20px 30px}
+  h2{font-size:28px;margin:30px 0 15px;color:#4A6CF7}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+  .card{background:white;padding:20px;border-radius:20px;box-shadow:0 5px 15px rgba(0,0,0,.06)}
+  .card span{font-size:32px}
+  .info{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;margin-top:15px}
+  @media(max-width:700px){.info{grid-template-columns:1fr} .hero-text h1{font-size:32px}}
+  .box{background:white;padding:22px;border-radius:20px;box-shadow:0 5px 15px rgba(0,0,0,.06)}
+  .box li{margin:8px 0;margin-left:18px}
+  table{width:100%;border-collapse:collapse;margin-top:10px}
+  th,td{padding:10px;text-align:left;border-bottom:1px solid #eee}
+  th{background:#EEF1FF;color:#4A6CF7}
+  .aviso{background:#FFF3CD;padding:18px;border-radius:18px;border-left:8px solid #FFB300;margin-top:15px}
+  .maestros{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;margin-top:15px}
+  .maestro{background:white;padding:18px;border-radius:18px;text-align:center;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+  .maestro div{font-size:45px}
+  .login{background:#1A237E;color:white;padding:28px;border-radius:25px;text-align:center;margin-top:35px}
+  .login input{padding:12px;border-radius:20px;border:none;width:220px;margin:5px}
+  .login button{background:#FFD93D;border:none;padding:12px 22px;border-radius:20px;font-weight:bold;cursor:pointer}
+  footer{text-align:center;padding:30px;color:#999;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div class="logo">🎓 Mi Escuela</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#escuela">La Escuela</a>
+      <a href="#horario">Horarios</a>
+      <a href="#maestros">Maestros</a>
+      <a href="#avisos">Avisos</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="inicio">
+  <div class="hero-text">
+    <p style="color:#FF6B9D;font-weight:bold">✨ BIENVENIDOS AL PORTAL ESCOLAR</p>
+    <h1>Aprender, crecer y soñar juntos</h1>
+    <p>Somos una escuela comprometida con la educación, los valores y el futuro de nuestros estudiantes. Aquí encontrarás toda la información de tu escuela en un solo lugar.</p>
+    <a class="btn" href="#escuela">Conocer mi escuela →</a>
+    <a class="btn2" href="#login">Entrar al portal</a>
+  </div>
+  <div class="hero-img">
+    🏫
+    <p style="font-size:16px;color:#555;margin-top:10px"><b>Escuela Secundaria / Preparatoria</b><br>Turno Matutino • Tuxtla Gutiérrez, Chiapas</p>
+    <p style="font-size:13px;background:#EEF1FF;padding:8px;border-radius:15px;margin-top:10px">📚 350+ estudiantes &nbsp; 👩‍🏫 25 maestros &nbsp; 🏆 15 años de historia</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <h2>📚 ¿Qué hay en el portal?</h2>
+  <div class="cards">
+    <div class="card"><span>📅</span><h3>Horarios y Calendario</h3><p>Consulta tu horario de clases, exámenes, vacaciones y eventos.</p></div>
+    <div class="card"><span>📝</span><h3>Calificaciones</h3><p>Revisa tus calificaciones y tareas pendientes de cada materia.</p></div>
+    <div class="card"><span>📢</span><h3>Avisos</h3><p>Entérate de juntas, festivales, suspensiones y actividades.</p></div>
+    <div class="card"><span>👩‍🏫</span><h3>Maestros y Materias</h3><p>Conoce a tus maestros, sus materias y horarios de atención.</p></div>
+  </div>
+
+  <h2 id="escuela">🏫 Información de nuestra escuela</h2>
+  <div class="info">
+    <div class="box">
+      <h3 style="color:#4A6CF7">Nuestra Historia</h3>
+      <p style="margin-top:10px">Nuestra escuela nació con el sueño de formar estudiantes responsables, creativos y con valores. Desde hace más de 15 años trabajamos para que cada alumno descubra su talento y cumpla sus metas.</p>
+      <p style="margin-top:10px"><b>Misión:</b> Formar estudiantes con conocimientos, valores y habilidades para la vida.</p>
+      <p style="margin-top:8px"><b>Visión:</b> Ser una escuela reconocida por su calidad, su ambiente familiar y su compromiso con la comunidad.</p>
+      <p style="margin-top:8px"><b>Valores:</b> Respeto, Responsabilidad, Honestidad, Solidaridad y Amor por aprender.</p>
+    </div>
+    <div class="box">
+      <h3 style="color:#FF6B9D">Datos Generales</h3>
+      <ul>
+        <li><b>Dirección:</b> Av. Central #123, Tuxtla Gutiérrez, Chiapas</li>
+        <li><b>Teléfono:</b> 961-123-4567</li>
+        <li><b>Correo:</b> contacto@miescuela.edu.mx</li>
+        <li><b>Horario:</b> Lunes a Viernes 7:00 am - 2:00 pm</li>
+        <li><b>Niveles:</b> Secundaria y Preparatoria</li>
+        <li><b>Instalaciones:</b> Salones, biblioteca, sala de cómputo, cancha, laboratorio y cafetería</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 id="horario">🗓️ Horario de Clases - Ejemplo</h2>
+  <div class="box" style="overflow-x:auto">
+    <table>
+      <tr><th>Hora</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th></tr>
+      <tr><td>7:00 - 7:50</td><td>Español</td><td>Matemáticas</td><td>Ciencias</td><td>Historia</td><td>Inglés</td></tr>
+      <tr><td>7:50 - 8:40</td><td>Matemáticas</td><td>Español</td><td>Inglés</td><td>Ciencias</td><td>Artes</td></tr>
+      <tr><td>8:40 - 9:10</td><td colspan="5" style="text-align:center;background:#FFF3CD"><b>☕ RECREO</b></td></tr>
+      <tr><td>9:10 - 10:00</td><td>Historia</td><td>Educ. Física</td><td>Matemáticas</td><td>Español</td><td>Ciencias</td></tr>
+      <tr><td>10:00 - 10:50</td><td>Inglés</td><td>Computación</td><td>Formación</td><td>Computación</td><td>Tutoría</td></tr>
+    </table>
+  </div>
+
+  <h2 id="maestros">👩‍🏫 Nuestros Maestros</h2>
+  <div class="maestros">
+    <div class="maestro"><div>👩‍🏫</div><b>Profa. María López</b><p>Español<br>marialopez@escuela.mx</p></div>
+    <div class="maestro"><div>👨‍🏫</div><b>Prof. Juan Pérez</b><p>Matemáticas<br>juanperez@escuela.mx</p></div>
+    <div class="maestro"><div>👩‍🏫</div><b>Profa. Ana Torres</b><p>Ciencias<br>anatorres@escuela.mx</p></div>
+    <div class="maestro"><div>👨‍🏫</div><b>Prof. Carlos Ruiz</b><p>Inglés<br>carlosruiz@escuela.mx</p></div>
+  </div>
+
+  <h2 id="avisos">📢 Avisos Importantes</h2>
+  <div class="aviso">
+    <b>📌 10 de Diciembre:</b> Junta de padres de familia a las 5:00 pm en el auditorio.<br><br>
+    <b>📌 12 de Diciembre:</b> Festival Navideño. ¡No faltes, ven con tu familia!<br><br>
+    <b>📌 15 de Diciembre:</b> Inicio de vacaciones de invierno. Nos vemos el 5 de Enero.
+  </div>
+
+  <div class="login" id="login">
+    <h2 style="color:white;margin:0">🔐 Entrar al Portal de Estudiantes</h2>
+    <p style="margin:10px 0">Consulta tus calificaciones y tareas</p>
+    <input type="text" placeholder="Usuario / Matrícula">
+    <input type="password" placeholder="Contraseña">
+    <br><br>
+    <button onclick="alert('¡Bienvenido al Portal Escolar! 🎓 Aquí podrás ver tus calificaciones.')">Entrar</button>
+    <p style="font-size:13px;margin-top:12px;opacity:.8">¿Olvidaste tu contraseña? Pregunta en Dirección o Control Escolar.</p>
+  </div>
+
+</div>
+
+<footer>
+  Portal Escolar 🎓 Mi Escuela • Hecho con amor por los estudiantes<br>
+  © 2026 - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
